@@ -9,3 +9,12 @@
 4. Check Excel reports
 5. Sort dividends by country and treat according to french tax rules
 > Depending on the stock company's country tax is payed at the source, means in the stock company's country. This amount must be declared in the french taxt declaration and then subtracted from the tax to be paid in France. This mechanism avoids double taxation.
+
+
+***
+
+# ToDo / Backlog : 
+* Add Text desciption in colomns in excel export file
+* Calculate € dividends based on foreign exchange rates
+* Check how Bonds and stock sell earnings can be checked as well 
+* update excel output format to fit the needs to the tax declaration to avoid manual rework
